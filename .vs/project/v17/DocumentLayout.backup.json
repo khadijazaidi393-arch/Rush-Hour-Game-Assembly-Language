@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4AF738D-E8BE-4F18-9D7E-61AFE2E41B20}|project.vcxproj|C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\proj.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E4AF738D-E8BE-4F18-9D7E-61AFE2E41B20}|project.vcxproj|solutionrelative:proj.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\i246506_DS-B_Khadija_CoalProject.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:i246506_DS-B_Khadija_CoalProject.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "i246506_DS-B_Khadija_CoalProject.asm",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\i246506_DS-B_Khadija_CoalProject.asm",
+              "RelativeDocumentMoniker": "i246506_DS-B_Khadija_CoalProject.asm",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\i246506_DS-B_Khadija_CoalProject.asm",
+              "RelativeToolTip": "i246506_DS-B_Khadija_CoalProject.asm",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAAALAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-03T18:28:31.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "masm.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets",
+              "ViewState": "AgIAADAAAAAAAAAAAAAlwEUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-03T15:46:26.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "proj.asm",
+              "DocumentMoniker": "C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\proj.asm",
+              "RelativeDocumentMoniker": "proj.asm",
+              "ToolTip": "C:\\Users\\Pc\\Desktop\\University\\FAST\\sem3\\coal lab\\project\\proj.asm",
+              "RelativeToolTip": "proj.asm",
+              "ViewState": "AgIAAKUFAAAAAAAAAAAwwGcGAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-27T04:53:19.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
