@@ -1,8 +1,8 @@
-# Rush Hour 🚖
+# Rush Hour 
 
 A console-based taxi simulator game written in x86 Assembly Language using the Irvine32 library. This project was developed as part of the Computer Organization and Assembly Language (COAL) course.
 
-## 🎮 Gameplay
+## Gameplay
 
 In **Rush Hour**, you play as a taxi driver navigating through a grid-based city. Your goal is to pick up passengers and packages, and successfully drop them off to earn points while avoiding obstacles along the way!
 
@@ -17,19 +17,19 @@ In **Rush Hour**, you play as a taxi driver navigating through a grid-based city
 - **Stats Tracking:** Monitors your score, remaining time, passengers picked up, and packages delivered.
 - **Save & Continue:** Pause and continue your game.
 
-## 🕹️ Controls
+## Controls
 - **W / A / S / D**: Move your taxi (Up, Left, Down, Right)
 - **SPACE**: Pick up and Drop off passengers/packages
 - **P**: Pause Game
 - **R**: Reset Screen
 - **M**: Return to Menu (from Game Over/Leaderboard/Instructions)
 
-## 🎯 Scoring System
+## Scoring System
 - **+10 Points:** Successfully dropping off a passenger or package.
 - **-2 Points:** Colliding with an obstacle (Red Taxi).
 - **-3 Points:** Colliding with an obstacle (Yellow Taxi).
 
-## 🛠️ Requirements & Setup
+## Requirements & Setup
 
 To run and compile this game, you will need:
 - **Visual Studio** (with C++ Desktop Development tools)
@@ -41,7 +41,7 @@ To run and compile this game, you will need:
 2. Ensure the Irvine32 library paths are correctly configured in the project properties.
 3. Build the solution and run the program (`Ctrl + F5`).
 
-## 📁 Project Structure
+## Project Structure
 - `i246506_DS-B_Khadija_CoalProject.asm`: Main Assembly source code containing the game logic.
 - `leaderboard.dat`: Data file used to store the top 10 high scores.
 - `project.sln` / `project.vcxproj`: Visual Studio solution and project configuration files.
